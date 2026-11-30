@@ -52,3 +52,16 @@ Diseñar e implantar un sistema de gestión de préstamos para la biblioteca esc
 9. Proporcionar al administrador o responsable de biblioteca herramientas para gestionar los usuarios, los recursos disponibles y todas las operaciones relacionadas con los préstamos.
 
 10. Mejorar la organización y el control de los recursos disponibles en la biblioteca, favoreciendo un uso responsable de los materiales y equipos del centro.
+
+
+### 1.5. Interesados
+
+Los principales interesados en el proyecto son las personas y grupos que utilizarán el sistema, participarán en su gestión o se verán beneficiados por su implantación.
+
+| Interesado | Relación con el proyecto | Necesidad principal |
+|---|---|---|
+| Alumnado | Usuario principal del sistema | Acceder a libros y equipos informáticos en préstamo. |
+| Profesorado | Usuario del sistema | Consultar y solicitar recursos educativos. |
+| Administrador de biblioteca | Responsable de la gestión | Controlar usuarios, inventario, préstamos y devoluciones. |
+| Equipo directivo | Responsable institucional | Supervisar el servicio y sus recursos. |
+| Departamento de informática | Apoyo técnico | Garantizar el funcionamiento y mantenimiento del sistema. |
