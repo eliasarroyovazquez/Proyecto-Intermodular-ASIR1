@@ -5,3 +5,4 @@ nav:
   - Introducción: 01_introduccion.md
   - Análisis y requisitos: 02_requisitos.md
   - Casos de uso: 03_casos_de_uso.md
+  - Arquitectura del sistema: 04_arquitectura.md
