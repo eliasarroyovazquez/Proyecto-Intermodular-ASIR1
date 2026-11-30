@@ -2,12 +2,12 @@
 
 
 
-### 1.1. Título del reto
+## 1.1. Título del reto
 
 Sistema de Gestión de Préstamos y Digitalización de la Biblioteca Escolar del IES Ribera del Tajo.
 
 
-### 1.2. Contexto
+## 1.2. Contexto
 
 El proyecto se desarrolla en el IES Ribera del Tajo, dentro del entorno educativo de un centro de enseñanza secundaria.
 
@@ -18,7 +18,7 @@ El proyecto plantea ampliar los servicios disponibles mediante la incorporación
 La iniciativa está orientada principalmente al alumnado, aunque también contempla al profesorado como usuario del servicio. Se pretende facilitar el acceso a recursos educativos y tecnológicos, ofreciendo la posibilidad de solicitar equipos portátiles para continuar las actividades académicas fuera del centro.
 
 
-### 1.3. Problemática o necesidad
+## 1.3. Problemática o necesidad
 
 El proyecto surge de la necesidad de facilitar el acceso a recursos informáticos al alumnado del IES Ribera del Tajo, especialmente a aquellos estudiantes que no disponen de un equipo portátil propio y que necesitan continuar realizando actividades académicas fuera del centro educativo.
 
@@ -27,13 +27,13 @@ Actualmente no existe un servicio de préstamo de ordenadores portátiles dirigi
 Asimismo, la incorporación de este servicio requiere establecer un sistema de control que permita conocer en todo momento la disponibilidad de los equipos, identificar a las personas responsables de cada préstamo, registrar el estado de los dispositivos y realizar un seguimiento de las fechas de devolución.
 
 
-### 1.4. Objetivos
+## 1.4. Objetivos
 
-#### Objetivo general
+### Objetivo general
 
 Diseñar e implantar un sistema de gestión de préstamos para la biblioteca escolar del IES Ribera del Tajo, que permita administrar los recursos bibliográficos y los equipos informáticos portátiles, facilitando su acceso al alumnado y al profesorado y garantizando un control organizado de su disponibilidad, estado, historial de préstamos y fechas de devolución.
 
-#### Objetivos específicos
+### Objetivos específicos
 
 1. Diseñar un sistema de gestión de usuarios que permita al alumnado y al profesorado disponer de cuentas personales para acceder a sus servicios.
 
@@ -56,7 +56,7 @@ Diseñar e implantar un sistema de gestión de préstamos para la biblioteca esc
 10. Mejorar la organización y el control de los recursos disponibles en la biblioteca, favoreciendo un uso responsable de los materiales y equipos del centro.
 
 
-### 1.5. Interesados
+## 1.5. Interesados
 
 Los principales interesados en el proyecto son las personas y grupos que utilizarán el sistema, participarán en su gestión o se verán beneficiados por su implantación.
 
