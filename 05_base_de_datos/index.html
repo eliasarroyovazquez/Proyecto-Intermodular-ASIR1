@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Diseño de la base de datos - Proyecto Intermodular ASIR</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="..">Proyecto Intermodular ASIR</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../01_introduccion/" class="nav-link">Introducción</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../02_requisitos/" class="nav-link">Análisis y requisitos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../03_casos_de_uso/" class="nav-link">Casos de uso</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../04_arquitectura/" class="nav-link">Arquitectura del sistema</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="./" class="nav-link active" aria-current="page">Diseño de la base de datos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../06_diagramas/" class="nav-link">Diagramas del sistema</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../07_diseno_interfaz/" class="nav-link">Diseño de la interfaz</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../08_diseno_tecnologico/" class="nav-link">Diseño tecnológico</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../09_plan_desarrollo/" class="nav-link">Plan de desarrollo</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../10_estructura_aplicacion/" class="nav-link">Estructura de la aplicación</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../04_arquitectura/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../06_diagramas/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#5-diseno-de-la-base-de-datos" class="nav-link">5. Diseño de la base de datos</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#51-introduccion" class="nav-link">5.1. Introducción</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#52-objetivos-de-la-base-de-datos" class="nav-link">5.2. Objetivos de la base de datos</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#53-tabla-de-usuarios" class="nav-link">5.3. Tabla de usuarios</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#54-tabla-de-libros" class="nav-link">5.4. Tabla de libros</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#55-tabla-de-equipos-informaticos" class="nav-link">5.5. Tabla de equipos informáticos</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#56-tabla-de-prestamos" class="nav-link">5.6. Tabla de préstamos</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#57-tabla-de-incidencias" class="nav-link">5.7. Tabla de incidencias</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#58-relaciones-entre-las-tablas" class="nav-link">5.8. Relaciones entre las tablas</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#59-restricciones-de-integridad" class="nav-link">5.9. Restricciones de integridad</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#510-resumen-del-diseno" class="nav-link">5.10. Resumen del diseño</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="5-diseno-de-la-base-de-datos">5. Diseño de la base de datos</h1>
+<h2 id="51-introduccion">5.1. Introducción</h2>
+<p>En este apartado se describe el diseño de la base de datos del Sistema de Gestión de Préstamos y Digitalización de la Biblioteca Escolar del IES Ribera del Tajo.</p>
+<p>La base de datos permitirá almacenar y organizar toda la información necesaria para el funcionamiento de la aplicación, incluyendo los usuarios, los libros, los equipos informáticos, los préstamos, las devoluciones y las incidencias.</p>
+<p>Se utilizará una estructura organizada mediante tablas relacionadas entre sí, con el objetivo de mantener la integridad y evitar duplicidades en la información.</p>
+<h2 id="52-objetivos-de-la-base-de-datos">5.2. Objetivos de la base de datos</h2>
+<p>Los principales objetivos del diseño de la base de datos son:</p>
+<ul>
+<li>Almacenar la información personal y los perfiles de los usuarios.</li>
+<li>Mantener un catálogo organizado de los libros de la biblioteca.</li>
+<li>Registrar los equipos informáticos disponibles para préstamo.</li>
+<li>Controlar los préstamos y las devoluciones de libros y equipos.</li>
+<li>Consultar las fechas de devolución y el tiempo restante de cada préstamo.</li>
+<li>Registrar las incidencias y el estado de los equipos.</li>
+<li>Mantener un historial de las operaciones realizadas.</li>
+<li>Garantizar la integridad y coherencia de los datos.</li>
+</ul>
+<h2 id="53-tabla-de-usuarios">5.3. Tabla de usuarios</h2>
+<p>La tabla <code>usuarios</code> almacenará los datos de las personas que podrán acceder al sistema.</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Tipo de dato</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>id_usuario</td>
+<td>INT</td>
+<td>Identificador único del usuario</td>
+</tr>
+<tr>
+<td>nombre</td>
+<td>VARCHAR(100)</td>
+<td>Nombre del usuario</td>
+</tr>
+<tr>
+<td>apellidos</td>
+<td>VARCHAR(150)</td>
+<td>Apellidos del usuario</td>
+</tr>
+<tr>
+<td>email</td>
+<td>VARCHAR(150)</td>
+<td>Correo electrónico</td>
+</tr>
+<tr>
+<td>password_hash</td>
+<td>VARCHAR(255)</td>
+<td>Contraseña almacenada mediante hash</td>
+</tr>
+<tr>
+<td>rol</td>
+<td>VARCHAR(20)</td>
+<td>Perfil: alumnado, profesorado o administrador</td>
+</tr>
+<tr>
+<td>activo</td>
+<td>BOOLEAN</td>
+<td>Indica si la cuenta está activa</td>
+</tr>
+</tbody>
+</table>
+<p>El campo <code>id_usuario</code> será la clave primaria de la tabla y permitirá identificar de forma única a cada usuario.</p>
+<h2 id="54-tabla-de-libros">5.4. Tabla de libros</h2>
+<p>La tabla <code>libros</code> almacenará la información de los recursos bibliográficos disponibles en la biblioteca escolar.</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Tipo de dato</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>id_libro</td>
+<td>INT</td>
+<td>Identificador único del libro</td>
+</tr>
+<tr>
+<td>titulo</td>
+<td>VARCHAR(200)</td>
+<td>Título del libro</td>
+</tr>
+<tr>
+<td>autor</td>
+<td>VARCHAR(150)</td>
+<td>Autor del libro</td>
+</tr>
+<tr>
+<td>editorial</td>
+<td>VARCHAR(100)</td>
+<td>Editorial</td>
+</tr>
+<tr>
+<td>isbn</td>
+<td>VARCHAR(20)</td>
+<td>Código ISBN del libro</td>
+</tr>
+<tr>
+<td>categoria</td>
+<td>VARCHAR(100)</td>
+<td>Categoría o temática</td>
+</tr>
+<tr>
+<td>disponible</td>
+<td>BOOLEAN</td>
+<td>Indica si el libro está disponible para préstamo</td>
+</tr>
+</tbody>
+</table>
+<p>El campo <code>id_libro</code> será la clave primaria de la tabla. Permitirá identificar cada libro de forma única dentro del catálogo.</p>
+<h2 id="55-tabla-de-equipos-informaticos">5.5. Tabla de equipos informáticos</h2>
+<p>La tabla <code>equipos</code> almacenará la información de los ordenadores portátiles y otros dispositivos informáticos disponibles para préstamo.</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Tipo de dato</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>id_equipo</td>
+<td>INT</td>
+<td>Identificador único del equipo</td>
+</tr>
+<tr>
+<td>codigo_inventario</td>
+<td>VARCHAR(50)</td>
+<td>Código identificativo del inventario</td>
+</tr>
+<tr>
+<td>marca</td>
+<td>VARCHAR(100)</td>
+<td>Fabricante del equipo</td>
+</tr>
+<tr>
+<td>modelo</td>
+<td>VARCHAR(100)</td>
+<td>Modelo del dispositivo</td>
+</tr>
+<tr>
+<td>numero_serie</td>
+<td>VARCHAR(100)</td>
+<td>Número de serie</td>
+</tr>
+<tr>
+<td>estado</td>
+<td>VARCHAR(30)</td>
+<td>Estado: disponible, prestado, averiado o mantenimiento</td>
+</tr>
+<tr>
+<td>observaciones</td>
+<td>TEXT</td>
+<td>Información adicional sobre el equipo</td>
+</tr>
+</tbody>
+</table>
+<p>El campo <code>id_equipo</code> será la clave primaria de la tabla. El campo <code>codigo_inventario</code> permitirá identificar el dispositivo dentro del inventario de la biblioteca.</p>
+<p>El estado del equipo permitirá conocer si puede prestarse o si necesita reparación o mantenimiento.</p>
+<h2 id="56-tabla-de-prestamos">5.6. Tabla de préstamos</h2>
+<p>La tabla <code>prestamos</code> almacenará las operaciones de préstamo realizadas por el alumnado y el profesorado. Permitirá controlar quién tiene cada recurso y cuándo debe devolverlo.</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Tipo de dato</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>id_prestamo</td>
+<td>INT</td>
+<td>Identificador único del préstamo</td>
+</tr>
+<tr>
+<td>id_usuario</td>
+<td>INT</td>
+<td>Usuario que realiza el préstamo</td>
+</tr>
+<tr>
+<td>tipo_recurso</td>
+<td>VARCHAR(20)</td>
+<td>Tipo de recurso: libro o equipo</td>
+</tr>
+<tr>
+<td>id_libro</td>
+<td>INT</td>
+<td>Identificador del libro, si corresponde</td>
+</tr>
+<tr>
+<td>id_equipo</td>
+<td>INT</td>
+<td>Identificador del equipo, si corresponde</td>
+</tr>
+<tr>
+<td>fecha_prestamo</td>
+<td>DATE</td>
+<td>Fecha en la que se realiza el préstamo</td>
+</tr>
+<tr>
+<td>fecha_devolucion_prevista</td>
+<td>DATE</td>
+<td>Fecha límite para devolver el recurso</td>
+</tr>
+<tr>
+<td>fecha_devolucion_real</td>
+<td>DATE</td>
+<td>Fecha en la que se devuelve realmente</td>
+</tr>
+<tr>
+<td>estado</td>
+<td>VARCHAR(20)</td>
+<td>Estado del préstamo: activo o devuelto</td>
+</tr>
+</tbody>
+</table>
+<p>El campo <code>id_prestamo</code> será la clave primaria de la tabla.</p>
+<p>El campo <code>id_usuario</code> permitirá relacionar cada préstamo con el usuario responsable. Los campos <code>id_libro</code> e <code>id_equipo</code> identificarán el recurso prestado.</p>
+<p>Cada préstamo corresponderá a un único recurso: un libro o un equipo informático. La fecha de devolución real permanecerá vacía mientras el recurso siga prestado.</p>
+<h2 id="57-tabla-de-incidencias">5.7. Tabla de incidencias</h2>
+<p>La tabla <code>incidencias</code> almacenará los problemas, averías y necesidades de mantenimiento detectados en los equipos informáticos.</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Tipo de dato</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>id_incidencia</td>
+<td>INT</td>
+<td>Identificador único de la incidencia</td>
+</tr>
+<tr>
+<td>id_equipo</td>
+<td>INT</td>
+<td>Equipo informático afectado</td>
+</tr>
+<tr>
+<td>id_usuario</td>
+<td>INT</td>
+<td>Usuario que comunica la incidencia, si procede</td>
+</tr>
+<tr>
+<td>descripcion</td>
+<td>TEXT</td>
+<td>Descripción del problema detectado</td>
+</tr>
+<tr>
+<td>fecha_incidencia</td>
+<td>DATE</td>
+<td>Fecha en la que se registra la incidencia</td>
+</tr>
+<tr>
+<td>estado</td>
+<td>VARCHAR(30)</td>
+<td>Estado: pendiente, en reparación o resuelta</td>
+</tr>
+</tbody>
+</table>
+<p>El campo <code>id_incidencia</code> será la clave primaria de la tabla.</p>
+<p>El campo <code>id_equipo</code> permitirá identificar el dispositivo afectado. De esta forma, el administrador podrá consultar las averías y controlar qué equipos necesitan reparación o mantenimiento.</p>
+<h2 id="58-relaciones-entre-las-tablas">5.8. Relaciones entre las tablas</h2>
+<p>Las tablas de la base de datos estarán relacionadas mediante claves primarias y claves foráneas.</p>
+<p>Las principales relaciones serán las siguientes:</p>
+<ul>
+<li><strong>Usuarios y préstamos:</strong> un usuario podrá tener varios préstamos, pero cada préstamo pertenecerá a un único usuario.</li>
+<li><strong>Libros y préstamos:</strong> un libro podrá aparecer en diferentes préstamos a lo largo del tiempo, pero cada préstamo de tipo libro corresponderá a un único libro.</li>
+<li><strong>Equipos y préstamos:</strong> un equipo informático podrá aparecer en diferentes préstamos a lo largo del tiempo, pero cada préstamo de tipo equipo corresponderá a un único equipo.</li>
+<li><strong>Equipos e incidencias:</strong> un equipo podrá tener varias incidencias registradas, pero cada incidencia estará asociada a un único equipo.</li>
+<li><strong>Usuarios e incidencias:</strong> un usuario podrá comunicar varias incidencias. La relación será opcional porque algunas incidencias podrán ser registradas directamente por el administrador.</li>
+</ul>
+<p>Estas relaciones permitirán mantener la información organizada y consultar el historial de préstamos e incidencias de cada recurso.</p>
+<h2 id="59-restricciones-de-integridad">5.9. Restricciones de integridad</h2>
+<p>Para garantizar la coherencia de la información almacenada, se establecerán las siguientes restricciones:</p>
+<ul>
+<li><strong>Identificadores únicos:</strong> cada usuario, libro, equipo, préstamo e incidencia tendrá un identificador único.</li>
+<li><strong>Claves primarias:</strong> todas las tablas tendrán una clave primaria que permitirá identificar cada registro.</li>
+<li><strong>Claves foráneas:</strong> los préstamos estarán relacionados con usuarios y recursos existentes. Las incidencias estarán relacionadas con equipos registrados.</li>
+<li><strong>Recurso obligatorio:</strong> cada préstamo deberá corresponder a un libro o a un equipo informático, pero nunca a ambos simultáneamente.</li>
+<li><strong>Disponibilidad:</strong> no se podrá prestar un libro o equipo que ya esté prestado o no se encuentre disponible.</li>
+<li><strong>Devoluciones:</strong> la fecha de devolución real no podrá ser anterior a la fecha del préstamo.</li>
+<li><strong>Integridad del inventario:</strong> los equipos averiados o en mantenimiento no podrán prestarse.</li>
+<li><strong>Historial:</strong> los préstamos devueltos se conservarán para poder consultar las operaciones anteriores.</li>
+</ul>
+<p>Estas restricciones ayudarán a evitar errores y garantizarán que la información de la biblioteca sea fiable.</p>
+<h2 id="510-resumen-del-diseno">5.10. Resumen del diseño</h2>
+<p>La base de datos estará formada inicialmente por cinco tablas principales:</p>
+<ol>
+<li><strong>usuarios:</strong> almacenará las cuentas y los perfiles de acceso.</li>
+<li><strong>libros:</strong> contendrá el catálogo de recursos bibliográficos.</li>
+<li><strong>equipos:</strong> registrará los ordenadores portátiles y su estado.</li>
+<li><strong>prestamos:</strong> permitirá controlar los préstamos y las devoluciones.</li>
+<li><strong>incidencias:</strong> almacenará las averías y los problemas técnicos.</li>
+</ol>
+<p>Las tablas estarán relacionadas mediante claves primarias y foráneas para mantener la integridad de la información.</p>
+<p>Este diseño permitirá gestionar de forma centralizada los recursos de la biblioteca, controlar los préstamos y consultar el historial de cada usuario y recurso.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

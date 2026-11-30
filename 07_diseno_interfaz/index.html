@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Diseño de la interfaz - Proyecto Intermodular ASIR</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="..">Proyecto Intermodular ASIR</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../01_introduccion/" class="nav-link">Introducción</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../02_requisitos/" class="nav-link">Análisis y requisitos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../03_casos_de_uso/" class="nav-link">Casos de uso</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../04_arquitectura/" class="nav-link">Arquitectura del sistema</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../05_base_de_datos/" class="nav-link">Diseño de la base de datos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../06_diagramas/" class="nav-link">Diagramas del sistema</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="./" class="nav-link active" aria-current="page">Diseño de la interfaz</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../08_diseno_tecnologico/" class="nav-link">Diseño tecnológico</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../09_plan_desarrollo/" class="nav-link">Plan de desarrollo</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../10_estructura_aplicacion/" class="nav-link">Estructura de la aplicación</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../06_diagramas/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../08_diseno_tecnologico/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#7-diseno-de-la-interfaz-de-usuario" class="nav-link">7. Diseño de la interfaz de usuario</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#71-introduccion" class="nav-link">7.1 Introducción</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#72-objetivos-del-diseno" class="nav-link">7.2 Objetivos del diseño</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#73-criterios-de-diseno" class="nav-link">7.3 Criterios de diseño</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#74-estructura-general-de-la-aplicacion" class="nav-link">7.4 Estructura general de la aplicación</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#75-pantallas-principales" class="nav-link">7.5 Pantallas principales</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#76-navegacion-segun-el-perfil-de-usuario" class="nav-link">7.6 Navegación según el perfil de usuario</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#77-diseno-adaptable" class="nav-link">7.7 Diseño adaptable</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#78-resumen" class="nav-link">7.8 Resumen</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="7-diseno-de-la-interfaz-de-usuario">7. Diseño de la interfaz de usuario</h1>
+<h2 id="71-introduccion">7.1 Introducción</h2>
+<p>La interfaz de usuario será el medio mediante el cual el alumnado, el profesorado y el administrador interactuarán con el sistema de gestión de préstamos de la biblioteca del IES Ribera del Tajo.</p>
+<p>Se diseñará una interfaz web sencilla, intuitiva y accesible, que permita consultar los recursos disponibles, realizar operaciones de préstamo y gestionar los equipos informáticos y los libros de la biblioteca.</p>
+<h2 id="72-objetivos-del-diseno">7.2 Objetivos del diseño</h2>
+<p>Los principales objetivos del diseño de la interfaz son:</p>
+<ul>
+<li>Facilitar el acceso al sistema desde un navegador web.</li>
+<li>Organizar las opciones según el perfil de cada usuario.</li>
+<li>Permitir consultar fácilmente los libros y equipos disponibles.</li>
+<li>Simplificar los procesos de préstamo y devolución.</li>
+<li>Mostrar información clara sobre los préstamos activos y sus fechas de devolución.</li>
+<li>Facilitar las tareas de administración y control de los recursos.</li>
+</ul>
+<h2 id="73-criterios-de-diseno">7.3 Criterios de diseño</h2>
+<p>La interfaz seguirá los siguientes criterios:</p>
+<ul>
+<li><strong>Simplicidad:</strong> evitar pantallas sobrecargadas de información.</li>
+<li><strong>Facilidad de uso:</strong> utilizar menús y opciones claramente identificables.</li>
+<li><strong>Coherencia:</strong> mantener una estructura visual similar en todas las secciones.</li>
+<li><strong>Seguridad:</strong> mostrar a cada usuario únicamente las opciones permitidas según su perfil.</li>
+<li><strong>Accesibilidad:</strong> utilizar textos legibles, colores adecuados y una navegación clara.</li>
+<li><strong>Adaptabilidad:</strong> permitir el uso desde ordenadores, tabletas y teléfonos móviles.</li>
+</ul>
+<h2 id="74-estructura-general-de-la-aplicacion">7.4 Estructura general de la aplicación</h2>
+<p>La aplicación contará con una estructura común formada por las siguientes partes:</p>
+<ul>
+<li><strong>Cabecera:</strong> mostrará el nombre del sistema y la información básica del usuario.</li>
+<li><strong>Menú de navegación:</strong> permitirá acceder a las distintas secciones disponibles.</li>
+<li><strong>Área principal:</strong> mostrará el contenido de cada sección.</li>
+<li><strong>Pie de página:</strong> incluirá información general del sistema.</li>
+</ul>
+<h2 id="75-pantallas-principales">7.5 Pantallas principales</h2>
+<h3 id="751-pantalla-de-inicio-de-sesion">7.5.1 Pantalla de inicio de sesión</h3>
+<p>Permitirá a los usuarios acceder al sistema mediante sus credenciales personales.</p>
+<p>Incluirá:
+- Campo para introducir el correo electrónico o nombre de usuario.
+- Campo para introducir la contraseña.
+- Botón para iniciar sesión.
+- Mensajes informativos en caso de error.</p>
+<h3 id="752-panel-principal">7.5.2 Panel principal</h3>
+<p>Después de iniciar sesión, cada usuario accederá a un panel principal adaptado a su perfil.</p>
+<p>Mostrará accesos directos a las funciones más importantes, como consultar recursos, revisar préstamos o gestionar el inventario.</p>
+<h3 id="753-catalogo-de-libros">7.5.3 Catálogo de libros</h3>
+<p>Permitirá consultar los libros registrados en la biblioteca.</p>
+<p>Mostrará información como el título, autor, categoría y disponibilidad de cada libro.</p>
+<h3 id="754-inventario-de-equipos-informaticos">7.5.4 Inventario de equipos informáticos</h3>
+<p>Permitirá consultar los ordenadores portátiles disponibles y su estado.</p>
+<p>Mostrará datos como el código de inventario, marca, modelo y disponibilidad del equipo.</p>
+<h3 id="755-gestion-de-prestamos">7.5.5 Gestión de préstamos</h3>
+<p>Permitirá consultar los préstamos realizados y su situación.</p>
+<p>Se mostrará el recurso prestado, la fecha del préstamo, la fecha prevista de devolución y el estado del préstamo.</p>
+<h3 id="756-panel-de-administracion">7.5.6 Panel de administración</h3>
+<p>Estará reservado al administrador o bibliotecario.</p>
+<p>Permitirá gestionar usuarios, libros, equipos informáticos, préstamos e incidencias.</p>
+<h2 id="76-navegacion-segun-el-perfil-de-usuario">7.6 Navegación según el perfil de usuario</h2>
+<p>La aplicación adaptará las opciones del menú según el perfil del usuario que haya iniciado sesión.</p>
+<p><strong>Alumnado:</strong>
+- Consultar el catálogo de libros.
+- Consultar los equipos informáticos disponibles.
+- Consultar sus préstamos activos.
+- Comprobar las fechas previstas de devolución.
+- Consultar su historial de préstamos.</p>
+<p><strong>Profesorado:</strong>
+- Consultar los libros y equipos disponibles.
+- Consultar sus préstamos activos.
+- Comprobar las fechas de devolución.
+- Consultar su historial de préstamos.</p>
+<p><strong>Administrador o bibliotecario:</strong>
+- Gestionar las cuentas de usuario.
+- Añadir, modificar y consultar libros.
+- Registrar y actualizar equipos informáticos.
+- Gestionar préstamos y devoluciones.
+- Consultar incidencias.
+- Supervisar el estado y la disponibilidad de los recursos.</p>
+<h2 id="77-diseno-adaptable">7.7 Diseño adaptable</h2>
+<p>La aplicación estará diseñada para adaptarse a diferentes tamaños de pantalla.</p>
+<p>Se priorizará su utilización desde ordenadores del centro educativo, aunque también deberá permitir el acceso desde tabletas y teléfonos móviles.</p>
+<p>Los menús, formularios y tablas deberán mantener una presentación clara y facilitar la navegación independientemente del dispositivo utilizado.</p>
+<h2 id="78-resumen">7.8 Resumen</h2>
+<p>El diseño de la interfaz establece la estructura visual y funcional de la aplicación. Se han definido las principales pantallas, los criterios de diseño y las opciones disponibles para cada perfil de usuario.</p>
+<p>Esta planificación servirá como base para desarrollar posteriormente la interfaz web del sistema.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

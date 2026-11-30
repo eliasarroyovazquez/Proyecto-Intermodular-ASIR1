@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Plan de desarrollo - Proyecto Intermodular ASIR</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="..">Proyecto Intermodular ASIR</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../01_introduccion/" class="nav-link">Introducción</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../02_requisitos/" class="nav-link">Análisis y requisitos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../03_casos_de_uso/" class="nav-link">Casos de uso</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../04_arquitectura/" class="nav-link">Arquitectura del sistema</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../05_base_de_datos/" class="nav-link">Diseño de la base de datos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../06_diagramas/" class="nav-link">Diagramas del sistema</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../07_diseno_interfaz/" class="nav-link">Diseño de la interfaz</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../08_diseno_tecnologico/" class="nav-link">Diseño tecnológico</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="./" class="nav-link active" aria-current="page">Plan de desarrollo</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../10_estructura_aplicacion/" class="nav-link">Estructura de la aplicación</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../08_diseno_tecnologico/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../10_estructura_aplicacion/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#9-plan-de-desarrollo" class="nav-link">9. Plan de desarrollo</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#91-introduccion" class="nav-link">9.1 Introducción</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#92-objetivos-del-desarrollo" class="nav-link">9.2 Objetivos del desarrollo</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#93-metodologia-de-trabajo" class="nav-link">9.3 Metodología de trabajo</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#94-fases-de-desarrollo" class="nav-link">9.4 Fases de desarrollo</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#95-planificacion-de-las-pruebas" class="nav-link">9.5 Planificación de las pruebas</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#96-control-de-versiones" class="nav-link">9.6 Control de versiones</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#97-resultado-esperado" class="nav-link">9.7 Resultado esperado</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#98-resumen" class="nav-link">9.8 Resumen</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="9-plan-de-desarrollo">9. Plan de desarrollo</h1>
+<h2 id="91-introduccion">9.1 Introducción</h2>
+<p>En este apartado se describe la planificación prevista para desarrollar el sistema de gestión de préstamos de la biblioteca escolar del IES Ribera del Tajo.</p>
+<p>El desarrollo se organizará en diferentes etapas para facilitar el trabajo, controlar el avance del proyecto y comprobar que cada funcionalidad cumple los requisitos establecidos.</p>
+<h2 id="92-objetivos-del-desarrollo">9.2 Objetivos del desarrollo</h2>
+<p>Los principales objetivos de esta fase son:</p>
+<ul>
+<li>Construir una aplicación web funcional.</li>
+<li>Implementar el sistema de autenticación de usuarios.</li>
+<li>Gestionar los diferentes perfiles y permisos.</li>
+<li>Desarrollar el catálogo de libros.</li>
+<li>Gestionar el inventario de equipos informáticos.</li>
+<li>Implementar los préstamos y las devoluciones.</li>
+<li>Permitir consultar los préstamos activos y el historial.</li>
+<li>Incorporar herramientas de administración.</li>
+<li>Comprobar el correcto funcionamiento de la aplicación.</li>
+</ul>
+<h2 id="93-metodologia-de-trabajo">9.3 Metodología de trabajo</h2>
+<p>El proyecto se desarrollará de forma incremental, implementando las funcionalidades por etapas.</p>
+<p>Cada etapa incluirá el diseño de la funcionalidad, su desarrollo y las comprobaciones necesarias para verificar su funcionamiento.</p>
+<p>Se utilizará GitHub para mantener el código fuente y registrar los cambios realizados durante el desarrollo.</p>
+<h2 id="94-fases-de-desarrollo">9.4 Fases de desarrollo</h2>
+<p>El desarrollo de la aplicación se dividirá en las siguientes fases:</p>
+<h3 id="fase-1-preparacion-del-entorno">Fase 1. Preparación del entorno</h3>
+<ul>
+<li>Organizar la estructura del proyecto.</li>
+<li>Preparar el entorno de servidor.</li>
+<li>Configurar la conexión con la base de datos.</li>
+<li>Crear la estructura inicial de la aplicación.</li>
+</ul>
+<h3 id="fase-2-desarrollo-de-la-base-de-datos">Fase 2. Desarrollo de la base de datos</h3>
+<ul>
+<li>Crear las tablas de usuarios.</li>
+<li>Crear las tablas de libros y equipos.</li>
+<li>Crear las tablas de préstamos e incidencias.</li>
+<li>Establecer las relaciones entre las tablas.</li>
+<li>Definir las restricciones de integridad.</li>
+</ul>
+<h3 id="fase-3-autenticacion-y-usuarios">Fase 3. Autenticación y usuarios</h3>
+<ul>
+<li>Implementar el inicio de sesión.</li>
+<li>Gestionar las cuentas de usuario.</li>
+<li>Establecer los perfiles de alumnado, profesorado y administrador.</li>
+<li>Aplicar los permisos correspondientes a cada perfil.</li>
+</ul>
+<h3 id="fase-4-gestion-de-recursos">Fase 4. Gestión de recursos</h3>
+<ul>
+<li>Implementar el catálogo de libros.</li>
+<li>Implementar el inventario de equipos informáticos.</li>
+<li>Permitir consultar la disponibilidad de los recursos.</li>
+<li>Incorporar las funciones de administración del inventario.</li>
+</ul>
+<h3 id="fase-5-gestion-de-prestamos">Fase 5. Gestión de préstamos</h3>
+<ul>
+<li>Implementar el registro de préstamos.</li>
+<li>Gestionar las devoluciones.</li>
+<li>Controlar las fechas previstas de devolución.</li>
+<li>Consultar los préstamos activos y el historial.</li>
+<li>Actualizar automáticamente la disponibilidad de los recursos.</li>
+</ul>
+<h3 id="fase-6-pruebas-y-correcciones">Fase 6. Pruebas y correcciones</h3>
+<ul>
+<li>Comprobar el inicio de sesión.</li>
+<li>Verificar los permisos de cada perfil.</li>
+<li>Probar los préstamos y las devoluciones.</li>
+<li>Comprobar la integridad de los datos.</li>
+<li>Corregir los errores detectados.</li>
+</ul>
+<h2 id="95-planificacion-de-las-pruebas">9.5 Planificación de las pruebas</h2>
+<p>Durante el desarrollo se realizarán pruebas para comprobar que las funcionalidades cumplen los requisitos establecidos.</p>
+<p>Se contemplan los siguientes tipos de pruebas:</p>
+<ul>
+<li><strong>Pruebas funcionales:</strong> verificar que cada función realiza correctamente su tarea.</li>
+<li><strong>Pruebas de autenticación:</strong> comprobar el acceso de los usuarios mediante sus credenciales.</li>
+<li><strong>Pruebas de permisos:</strong> verificar que cada perfil solamente puede acceder a las funciones autorizadas.</li>
+<li><strong>Pruebas de base de datos:</strong> comprobar que la información se almacena y relaciona correctamente.</li>
+<li><strong>Pruebas de préstamos:</strong> verificar el registro, la devolución y la actualización de la disponibilidad.</li>
+<li><strong>Pruebas de interfaz:</strong> comprobar que las pantallas son claras y fáciles de utilizar.</li>
+</ul>
+<h2 id="96-control-de-versiones">9.6 Control de versiones</h2>
+<p>Se utilizará GitHub para mantener un historial de los cambios realizados durante el desarrollo.</p>
+<p>Los cambios se registrarán mediante commits, permitiendo identificar las modificaciones y mantener organizado el trabajo.</p>
+<p>La rama principal del proyecto será <code>main</code>.</p>
+<h2 id="97-resultado-esperado">9.7 Resultado esperado</h2>
+<p>Al finalizar el desarrollo se espera disponer de una aplicación web que permita gestionar los libros y equipos informáticos de la biblioteca escolar.</p>
+<p>El sistema deberá permitir identificar a los usuarios, controlar los préstamos y devoluciones, consultar la disponibilidad de los recursos y facilitar las tareas administrativas.</p>
+<h2 id="98-resumen">9.8 Resumen</h2>
+<p>El plan de desarrollo establece las etapas necesarias para construir la aplicación, desde la preparación del entorno hasta las pruebas finales.</p>
+<p>La organización por fases permitirá desarrollar el proyecto de forma progresiva y comprobar el funcionamiento de cada una de sus partes.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

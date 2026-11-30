@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Diseño tecnológico - Proyecto Intermodular ASIR</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="..">Proyecto Intermodular ASIR</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../01_introduccion/" class="nav-link">Introducción</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../02_requisitos/" class="nav-link">Análisis y requisitos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../03_casos_de_uso/" class="nav-link">Casos de uso</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../04_arquitectura/" class="nav-link">Arquitectura del sistema</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../05_base_de_datos/" class="nav-link">Diseño de la base de datos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../06_diagramas/" class="nav-link">Diagramas del sistema</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../07_diseno_interfaz/" class="nav-link">Diseño de la interfaz</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="./" class="nav-link active" aria-current="page">Diseño tecnológico</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../09_plan_desarrollo/" class="nav-link">Plan de desarrollo</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../10_estructura_aplicacion/" class="nav-link">Estructura de la aplicación</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../07_diseno_interfaz/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../09_plan_desarrollo/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#8-diseno-tecnologico" class="nav-link">8. Diseño tecnológico</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#81-introduccion" class="nav-link">8.1 Introducción</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#82-arquitectura-tecnologica" class="nav-link">8.2 Arquitectura tecnológica</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#83-tecnologias-de-desarrollo" class="nav-link">8.3 Tecnologías de desarrollo</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#84-sistema-gestor-de-bases-de-datos" class="nav-link">8.4 Sistema gestor de bases de datos</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#85-entorno-de-servidor" class="nav-link">8.5 Entorno de servidor</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#86-herramientas-de-desarrollo-y-documentacion" class="nav-link">8.6 Herramientas de desarrollo y documentación</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#87-justificacion-de-las-tecnologias" class="nav-link">8.7 Justificación de las tecnologías</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#88-resumen" class="nav-link">8.8 Resumen</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="8-diseno-tecnologico">8. Diseño tecnológico</h1>
+<h2 id="81-introduccion">8.1 Introducción</h2>
+<p>En este apartado se describen las tecnologías que se utilizarán para desarrollar el sistema de gestión de préstamos de la biblioteca escolar del IES Ribera del Tajo.</p>
+<p>La elección tecnológica tendrá en cuenta la facilidad de desarrollo, la seguridad, el mantenimiento, la compatibilidad y los conocimientos adquiridos durante el ciclo formativo de Administración de Sistemas Informáticos en Red (ASIR).</p>
+<h2 id="82-arquitectura-tecnologica">8.2 Arquitectura tecnológica</h2>
+<p>El sistema seguirá una arquitectura cliente-servidor de tres capas:</p>
+<ul>
+<li><strong>Capa de presentación:</strong> permitirá a los usuarios interactuar con la aplicación mediante un navegador web.</li>
+<li><strong>Capa de lógica de negocio:</strong> procesará las operaciones relacionadas con usuarios, recursos, préstamos y devoluciones.</li>
+<li><strong>Capa de datos:</strong> almacenará la información de usuarios, libros, equipos informáticos, préstamos e incidencias.</li>
+</ul>
+<p>Esta separación facilitará el mantenimiento y la ampliación futura de la aplicación.</p>
+<h2 id="83-tecnologias-de-desarrollo">8.3 Tecnologías de desarrollo</h2>
+<p>Para el desarrollo de la aplicación se propone utilizar las siguientes tecnologías:</p>
+<ul>
+<li><strong>HTML5:</strong> para definir la estructura de las páginas web.</li>
+<li><strong>CSS3:</strong> para diseñar la apariencia visual y adaptar la interfaz a diferentes dispositivos.</li>
+<li><strong>JavaScript:</strong> para incorporar interactividad en la interfaz.</li>
+<li><strong>PHP:</strong> como lenguaje de programación del lado del servidor para gestionar la lógica de negocio.</li>
+<li><strong>MySQL:</strong> como sistema gestor de bases de datos para almacenar la información del sistema.</li>
+</ul>
+<h2 id="84-sistema-gestor-de-bases-de-datos">8.4 Sistema gestor de bases de datos</h2>
+<p>Se utilizará MySQL como sistema gestor de bases de datos relacional.</p>
+<p>La base de datos permitirá almacenar y relacionar la información correspondiente a:</p>
+<ul>
+<li>Usuarios y sus perfiles.</li>
+<li>Libros registrados en la biblioteca.</li>
+<li>Equipos informáticos del centro.</li>
+<li>Préstamos y devoluciones.</li>
+<li>Incidencias relacionadas con los equipos.</li>
+</ul>
+<p>Se utilizarán claves primarias y claves foráneas para mantener la integridad de los datos y establecer relaciones entre las diferentes tablas.</p>
+<h2 id="85-entorno-de-servidor">8.5 Entorno de servidor</h2>
+<p>La aplicación necesitará un entorno de servidor capaz de ejecutar PHP y comunicarse con la base de datos MySQL.</p>
+<p>Se propone utilizar Apache como servidor web, encargado de recibir las peticiones de los usuarios y entregar las páginas de la aplicación.</p>
+<p>El servidor alojará la aplicación y permitirá el acceso desde los equipos conectados a la red del centro educativo.</p>
+<h2 id="86-herramientas-de-desarrollo-y-documentacion">8.6 Herramientas de desarrollo y documentación</h2>
+<p>Durante el desarrollo del proyecto se utilizarán las siguientes herramientas:</p>
+<ul>
+<li><strong>GitHub:</strong> para almacenar el código fuente y mantener un historial de cambios.</li>
+<li><strong>GitHub Pages:</strong> para publicar la documentación del proyecto.</li>
+<li><strong>Markdown:</strong> para redactar la documentación técnica.</li>
+<li><strong>MkDocs:</strong> para generar el sitio web de documentación.</li>
+<li><strong>GitHub Actions:</strong> para automatizar la publicación de la documentación.</li>
+</ul>
+<h2 id="87-justificacion-de-las-tecnologias">8.7 Justificación de las tecnologías</h2>
+<p>La selección de estas tecnologías responde a los siguientes motivos:</p>
+<ul>
+<li>Son tecnologías ampliamente utilizadas en el desarrollo web.</li>
+<li>Permiten construir aplicaciones basadas en arquitectura cliente-servidor.</li>
+<li>MySQL facilita la gestión de información estructurada y relacionada.</li>
+<li>PHP permite desarrollar la lógica de negocio en el servidor.</li>
+<li>Apache proporciona un entorno para alojar la aplicación web.</li>
+<li>GitHub facilita el control de versiones y la organización del proyecto.</li>
+</ul>
+<h2 id="88-resumen">8.8 Resumen</h2>
+<p>En este apartado se ha definido una propuesta tecnológica basada en HTML5, CSS3, JavaScript, PHP, MySQL y Apache.</p>
+<p>Estas tecnologías servirán como base para desarrollar una aplicación web que permita gestionar de forma organizada los préstamos de libros y equipos informáticos de la biblioteca escolar.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

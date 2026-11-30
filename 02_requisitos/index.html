@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Análisis y requisitos - Proyecto Intermodular ASIR</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="..">Proyecto Intermodular ASIR</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../01_introduccion/" class="nav-link">Introducción</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="./" class="nav-link active" aria-current="page">Análisis y requisitos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../03_casos_de_uso/" class="nav-link">Casos de uso</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../04_arquitectura/" class="nav-link">Arquitectura del sistema</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../05_base_de_datos/" class="nav-link">Diseño de la base de datos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../06_diagramas/" class="nav-link">Diagramas del sistema</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../07_diseno_interfaz/" class="nav-link">Diseño de la interfaz</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../08_diseno_tecnologico/" class="nav-link">Diseño tecnológico</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../09_plan_desarrollo/" class="nav-link">Plan de desarrollo</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../10_estructura_aplicacion/" class="nav-link">Estructura de la aplicación</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../01_introduccion/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../03_casos_de_uso/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#2-analisis-y-especificacion-de-requisitos" class="nav-link">2. Análisis y especificación de requisitos</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#21-introduccion" class="nav-link">2.1. Introducción</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#22-alcance-del-sistema" class="nav-link">2.2. Alcance del sistema</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#23-tipos-de-usuarios" class="nav-link">2.3. Tipos de usuarios</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#24-requisitos-funcionales" class="nav-link">2.4. Requisitos funcionales</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#25-requisitos-no-funcionales" class="nav-link">2.5. Requisitos no funcionales</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#26-reglas-de-negocio" class="nav-link">2.6. Reglas de negocio</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#27-resumen" class="nav-link">2.7. Resumen</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="2-analisis-y-especificacion-de-requisitos">2. Análisis y especificación de requisitos</h1>
+<h2 id="21-introduccion">2.1. Introducción</h2>
+<p>Este documento recoge los requisitos funcionales y no funcionales del Sistema de Gestión de Préstamos y Digitalización de la Biblioteca Escolar del IES Ribera del Tajo.</p>
+<p>Su finalidad es establecer las funcionalidades que deberá ofrecer el sistema, los usuarios que podrán utilizarlo y las condiciones técnicas y de seguridad que deberá cumplir.</p>
+<h2 id="22-alcance-del-sistema">2.2. Alcance del sistema</h2>
+<p>El sistema permitirá gestionar los préstamos de libros y equipos informáticos portátiles de la biblioteca escolar.</p>
+<p>La aplicación contará con diferentes perfiles de usuario: alumnado, profesorado y administrador o bibliotecario.</p>
+<p>El alumnado y el profesorado podrán consultar los recursos disponibles y gestionar la información relacionada con sus préstamos. El administrador será responsable de gestionar los usuarios, los recursos del inventario y las operaciones de préstamo y devolución.</p>
+<h2 id="23-tipos-de-usuarios">2.3. Tipos de usuarios</h2>
+<ul>
+<li><strong>Alumnado:</strong> podrá consultar el catálogo de libros y los equipos disponibles, así como consultar sus préstamos activos y las fechas previstas de devolución.</li>
+<li><strong>Profesorado:</strong> podrá consultar los recursos disponibles y gestionar sus préstamos de acuerdo con las normas establecidas por el centro.</li>
+<li><strong>Administrador o bibliotecario:</strong> tendrá permisos para gestionar usuarios, libros, equipos informáticos, préstamos y devoluciones.</li>
+</ul>
+<h2 id="24-requisitos-funcionales">2.4. Requisitos funcionales</h2>
+<p>Los requisitos funcionales describen las operaciones que deberá permitir realizar el sistema.</p>
+<p><strong>RF-01. Registro de usuarios:</strong> el sistema permitirá registrar cuentas personales para el alumnado y el profesorado.</p>
+<p><strong>RF-02. Autenticación:</strong> los usuarios podrán iniciar y cerrar sesión mediante sus credenciales.</p>
+<p><strong>RF-03. Gestión de roles:</strong> el sistema diferenciará entre alumnado, profesorado y administrador, asignando permisos según el perfil.</p>
+<p><strong>RF-04. Gestión de equipos informáticos:</strong> el administrador podrá registrar, modificar y eliminar equipos portátiles del inventario.</p>
+<p><strong>RF-05. Consulta de disponibilidad:</strong> los usuarios podrán consultar qué equipos informáticos están disponibles para préstamo.</p>
+<p><strong>RF-06. Gestión de préstamos de equipos:</strong> el administrador podrá registrar los préstamos de portátiles, identificando al usuario responsable y la fecha prevista de devolución.</p>
+<p><strong>RF-07. Gestión de devoluciones de equipos:</strong> el administrador podrá registrar la devolución de los equipos y actualizar su disponibilidad y estado.</p>
+<p><strong>RF-08. Gestión del catálogo de libros:</strong> el administrador podrá añadir, modificar y eliminar libros del catálogo.</p>
+<p><strong>RF-09. Préstamo y devolución de libros:</strong> el sistema permitirá registrar las operaciones de préstamo y devolución de libros.</p>
+<p><strong>RF-10. Consulta de préstamos:</strong> cada usuario podrá consultar sus préstamos activos, su historial y el tiempo restante hasta la fecha de devolución.</p>
+<p><strong>RF-11. Control de incidencias:</strong> el administrador podrá registrar el estado de los equipos y las incidencias o desperfectos detectados.</p>
+<p><strong>RF-12. Gestión administrativa:</strong> el administrador podrá consultar y supervisar los usuarios, recursos y operaciones realizadas en el sistema.</p>
+<h2 id="25-requisitos-no-funcionales">2.5. Requisitos no funcionales</h2>
+<p>Los requisitos no funcionales establecen las características de calidad y las condiciones técnicas que deberá cumplir el sistema.</p>
+<p><strong>RNF-01. Seguridad:</strong> el acceso al sistema estará protegido mediante autenticación de usuarios.</p>
+<p><strong>RNF-02. Control de acceso:</strong> cada usuario únicamente podrá realizar las operaciones permitidas por su rol.</p>
+<p><strong>RNF-03. Protección de datos:</strong> la información personal de los usuarios y el historial de préstamos deberán almacenarse y gestionarse de forma segura.</p>
+<p><strong>RNF-04. Usabilidad:</strong> la aplicación tendrá una interfaz sencilla, clara e intuitiva para facilitar su utilización.</p>
+<p><strong>RNF-05. Disponibilidad:</strong> el sistema deberá estar disponible para los usuarios durante el horario de funcionamiento establecido por el centro.</p>
+<p><strong>RNF-06. Rendimiento:</strong> las consultas de usuarios, recursos y préstamos deberán realizarse en un tiempo de respuesta adecuado.</p>
+<p><strong>RNF-07. Compatibilidad:</strong> la aplicación deberá poder utilizarse desde los navegadores web habituales y adaptarse a diferentes tamaños de pantalla.</p>
+<p><strong>RNF-08. Mantenimiento:</strong> el sistema deberá estar organizado de forma que facilite futuras modificaciones, mejoras y correcciones.</p>
+<p><strong>RNF-09. Integridad de la información:</strong> el sistema deberá evitar registros inconsistentes, como préstamos de equipos que ya estén prestados o devoluciones duplicadas.</p>
+<p><strong>RNF-10. Trazabilidad:</strong> las operaciones administrativas importantes deberán quedar registradas para facilitar su supervisión.</p>
+<h2 id="26-reglas-de-negocio">2.6. Reglas de negocio</h2>
+<p>Las reglas de negocio establecen las condiciones que deberán cumplirse para garantizar una gestión correcta de los recursos de la biblioteca.</p>
+<p><strong>RN-01. Identificación del usuario:</strong> todo préstamo deberá estar asociado a un usuario registrado en el sistema.</p>
+<p><strong>RN-02. Disponibilidad de recursos:</strong> únicamente podrán prestarse libros y equipos informáticos que estén disponibles.</p>
+<p><strong>RN-03. Responsabilidad del préstamo:</strong> cada préstamo tendrá asociado un usuario responsable y una fecha prevista de devolución.</p>
+<p><strong>RN-04. Control de devoluciones:</strong> cuando se registre la devolución de un recurso, el sistema actualizará su disponibilidad.</p>
+<p><strong>RN-05. Estado de los equipos:</strong> los equipos informáticos que presenten averías o desperfectos no podrán prestarse hasta que se encuentren en condiciones adecuadas.</p>
+<p><strong>RN-06. Permisos administrativos:</strong> solamente los usuarios con perfil de administrador podrán gestionar el inventario y supervisar las operaciones de préstamo y devolución.</p>
+<p><strong>RN-07. Consulta personal:</strong> cada usuario únicamente podrá consultar la información de sus propios préstamos.</p>
+<p><strong>RN-08. Historial:</strong> las operaciones de préstamo y devolución deberán conservarse para mantener un historial de los movimientos de los recursos.</p>
+<h2 id="27-resumen">2.7. Resumen</h2>
+<p>El sistema deberá proporcionar una solución organizada y segura para gestionar los préstamos de libros y equipos informáticos de la biblioteca escolar.</p>
+<p>La aplicación dará prioridad al control de los equipos portátiles, facilitando su disponibilidad para el alumnado que no disponga de un dispositivo propio, sin dejar de ofrecer las funcionalidades necesarias para la gestión del catálogo bibliográfico.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

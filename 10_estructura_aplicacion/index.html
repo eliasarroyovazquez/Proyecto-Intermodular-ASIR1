@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Estructura de la aplicación - Proyecto Intermodular ASIR</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="..">Proyecto Intermodular ASIR</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../01_introduccion/" class="nav-link">Introducción</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../02_requisitos/" class="nav-link">Análisis y requisitos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../03_casos_de_uso/" class="nav-link">Casos de uso</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../04_arquitectura/" class="nav-link">Arquitectura del sistema</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../05_base_de_datos/" class="nav-link">Diseño de la base de datos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../06_diagramas/" class="nav-link">Diagramas del sistema</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../07_diseno_interfaz/" class="nav-link">Diseño de la interfaz</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../08_diseno_tecnologico/" class="nav-link">Diseño tecnológico</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../09_plan_desarrollo/" class="nav-link">Plan de desarrollo</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="./" class="nav-link active" aria-current="page">Estructura de la aplicación</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../09_plan_desarrollo/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" class="nav-link disabled">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#10-estructura-de-la-aplicacion" class="nav-link">10. Estructura de la aplicación</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#101-introduccion" class="nav-link">10.1 Introducción</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#102-organizacion-general" class="nav-link">10.2 Organización general</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#103-directorios-principales" class="nav-link">10.3 Directorios principales</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#104-organizacion-de-los-modulos" class="nav-link">10.4 Organización de los módulos</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#105-archivos-principales" class="nav-link">10.5 Archivos principales</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#106-seguridad-de-la-estructura" class="nav-link">10.6 Seguridad de la estructura</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#107-mantenimiento-y-ampliacion" class="nav-link">10.7 Mantenimiento y ampliación</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#108-resumen" class="nav-link">10.8 Resumen</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="10-estructura-de-la-aplicacion">10. Estructura de la aplicación</h1>
+<h2 id="101-introduccion">10.1 Introducción</h2>
+<p>En este apartado se define la organización de los archivos y directorios que formarán parte de la aplicación web de gestión de préstamos de la biblioteca escolar del IES Ribera del Tajo.</p>
+<p>La estructura se organizará de forma modular para facilitar el desarrollo, el mantenimiento y la ampliación futura del sistema.</p>
+<h2 id="102-organizacion-general">10.2 Organización general</h2>
+<p>La aplicación estará organizada en diferentes directorios, cada uno destinado a una función específica.</p>
+<p>Se propone separar los archivos de interfaz, la lógica de negocio, la configuración y los recursos estáticos.</p>
+<p>Esta organización permitirá mantener el código ordenado y facilitará la localización de los archivos durante el desarrollo.</p>
+<h2 id="103-directorios-principales">10.3 Directorios principales</h2>
+<p>Los principales directorios previstos serán:</p>
+<ul>
+<li><strong>config:</strong> contendrá los archivos de configuración y conexión con la base de datos.</li>
+<li><strong>public:</strong> contendrá los archivos accesibles desde el navegador.</li>
+<li><strong>assets:</strong> almacenará los archivos CSS, JavaScript e imágenes.</li>
+<li><strong>includes:</strong> contendrá componentes reutilizables de PHP.</li>
+<li><strong>modules:</strong> agrupará las funcionalidades principales del sistema.</li>
+<li>
+<p><strong>database:</strong> contendrá los archivos relacionados con la estructura y configuración de la base de datos.</p>
+</li>
+<li>
+<h2 id="104-organizacion-de-los-modulos">10.4 Organización de los módulos</h2>
+</li>
+</ul>
+<p>El directorio <code>modules</code> contendrá las diferentes funcionalidades de la aplicación:</p>
+<ul>
+<li><strong>usuarios:</strong> gestión de cuentas, perfiles y permisos.</li>
+<li><strong>libros:</strong> consulta y administración del catálogo de libros.</li>
+<li><strong>equipos:</strong> gestión del inventario de ordenadores portátiles.</li>
+<li><strong>prestamos:</strong> registro, consulta y devolución de recursos.</li>
+<li><strong>incidencias:</strong> registro y seguimiento de problemas relacionados con los equipos.</li>
+</ul>
+<p>Cada módulo tendrá sus propios archivos para organizar las operaciones correspondientes.</p>
+<h2 id="105-archivos-principales">10.5 Archivos principales</h2>
+<p>La aplicación contará con los siguientes archivos principales:</p>
+<ul>
+<li><strong>index.php:</strong> será el punto de entrada de la aplicación.</li>
+<li><strong>login.php:</strong> permitirá iniciar sesión.</li>
+<li><strong>logout.php:</strong> permitirá cerrar la sesión.</li>
+<li><strong>config/database.php:</strong> contendrá la configuración necesaria para conectar con la base de datos.</li>
+<li><strong>includes/header.php:</strong> contendrá la cabecera común de las páginas.</li>
+<li><strong>includes/footer.php:</strong> contendrá el pie de página común.</li>
+</ul>
+<h2 id="106-seguridad-de-la-estructura">10.6 Seguridad de la estructura</h2>
+<p>La organización de los archivos tendrá en cuenta los siguientes aspectos de seguridad:</p>
+<ul>
+<li>Los archivos de configuración no deberán ser accesibles directamente desde el navegador.</li>
+<li>Las contraseñas se almacenarán mediante funciones seguras de hash.</li>
+<li>Las operaciones de acceso a la base de datos utilizarán consultas preparadas.</li>
+<li>Las páginas privadas comprobarán que el usuario ha iniciado sesión.</li>
+<li>Se comprobarán los permisos antes de realizar operaciones administrativas.</li>
+</ul>
+<h2 id="107-mantenimiento-y-ampliacion">10.7 Mantenimiento y ampliación</h2>
+<p>La estructura modular permitirá incorporar nuevas funcionalidades sin tener que modificar toda la aplicación.</p>
+<p>También facilitará la corrección de errores, la actualización de componentes y el mantenimiento del sistema.</p>
+<h2 id="108-resumen">10.8 Resumen</h2>
+<p>La estructura propuesta organiza la aplicación en directorios y módulos independientes.</p>
+<p>Esta organización permitirá desarrollar un sistema ordenado, seguro y preparado para futuras ampliaciones.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
