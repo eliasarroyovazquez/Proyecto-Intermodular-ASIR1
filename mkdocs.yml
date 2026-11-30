@@ -1,10 +1,5 @@
 site_name: Proyecto Intermodular ASIR
 
-theme:
-  name: readthedocs
-  navigation_depth: 3  # Esto hace que se desplieguen los subtítulos (## y ###) con puntos
-  collapse_navigation: False # Mantiene el índice siempre desplegado
-
 nav:
   - Inicio: index.md
   - Introducción: 01_introduccion.md
