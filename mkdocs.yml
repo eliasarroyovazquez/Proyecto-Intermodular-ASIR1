@@ -4,3 +4,4 @@ nav:
   - Inicio: index.md
   - Introducción: 01_introduccion.md
   - Análisis y requisitos: 02_requisitos.md
+  - Casos de uso: 03_casos_de_uso.md
